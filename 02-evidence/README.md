@@ -1,6 +1,6 @@
 # 事实证据、来源与审计
 
-## 当前审计入口
+## 当前审计入口\n\n- **[第33轮独立AI红队复核](audits/round-33-independent-ai-red-team-review-2026-12-04.md)**：两条独立AI研究Agent分别复核SoC/CPU/异构AI与Android/Runtime/功耗测量；主审直接对照v0.2母稿、24页合同和Round31 EX定义。结论为P0/P1文字修订后再制作Review Draft可编辑PPTX；AI审查不构成人类专家签字。\n- **[Round33事务记录](../00-project/research-transactions/round-33-2026-12-04.md)** · [状态快照33](../00-project/project-goal-and-status-round-33-2026-12-04.md)。
 
 - **[第31轮EX-01—EX-12 v0.2增量专家评审包](audits/round-31-EX-01-EX-12-v0.2增量专家评审包-2026-12-04.md)**：已提交Issue #1的增量专家裁决清单，聚焦S13/S14/S18/S20/S21/S22/S23和YODA/MNN-AECS/TurboInfer/Android NPU Manager的证据边界；已通过[Issue #1公开邀请评论](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/issues/1#issuecomment-7413650885)提交；当前等待外部专家响应，尚无正式裁决。
 - **[第32轮v0.2冻结前终审](audits/round-32-v0.2冻结前终审-2026-12-04.md)**：母稿与24页合同的标题/引用/台账一致性、S14措辞、§12未来方向去重，以及Arm/MediaTek/OPPO 2026产品化来源复核；[v0.2母稿](../05-deliverables/14-智能手机SoC与CPU微架构演进-详细技术汇报母稿-v0.2-2026-12-04.md) · [v0.2 24页合同](../05-deliverables/15-24页技术汇报PPT逐页取材与证据合同-v0.2-2026-12-04.md)。
