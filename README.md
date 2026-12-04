@@ -72,7 +72,7 @@
 
 ## 四、下一步
 
-1. **完成Round 30高优先级来源核验：** 重点检查YODA、NPU Ready、When NPUs Are Not Always Faster、TurboInfer全文和测量口径。
+1. **完成Round 30高优先级来源核验：** 优先补齐YODA与TurboInfer全文；复核COSM不同段落的指标口径，以及Android NPU Manager/Wattson适用设备边界。
 2. **局部修订母稿与24页合同：** 优先S13、S14、S18、S20、S21、S22、S23；不推翻已通过的历史主线。
 3. **处理28条未映射来源中的实质引用项：** 先映射当前报告真正引用的来源，重复或纯背景记录不机械清零。
 4. **保持正式技术审核独立：** Issue #1仍待真实外部专家裁决；Q3微架构单因素收益仍BLOCK。
