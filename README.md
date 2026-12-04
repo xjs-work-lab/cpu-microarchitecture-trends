@@ -1,11 +1,11 @@
 # 智能手机 SoC 整体架构演进｜技术洞察知识库
 
-> **当前状态（2026-12-04）：Round 29仍是main分支最新基线；Round 30研究刷新与Round 31 v0.2内容整合已形成待审PR分支。** v0.2详细母稿与24页内容合同已整合并通过结构检查，但仍是候选稿；YODA/TurboInfer全文待核验，114条台账已有88条Claim映射、26条对应判断空白（7条重复、19条背景索引），Issue #1仍待独立专家裁决，完整可编辑PPTX尚未制作。
+> **当前状态（2026-12-04）：Round 29仍是main分支最新基线；Round 30研究刷新、Round 31 v0.2整合与Round 32冻结前终审修订已形成待审PR分支。** v0.2详细母稿与24页内容合同已整合并通过结构检查，但仍是候选稿；YODA/TurboInfer全文待核验，114条台账已有88条Claim映射、26条对应判断空白（7条重复、19条背景索引），Issue #1仍待独立专家裁决，完整可编辑PPTX尚未制作。
 
 仓名 `cpu-microarchitecture-trends` 沿用早期命名；项目研究对象是**智能手机完整 SoC/平台的 2007—2026 年演进及 2027—2028 年有条件前瞻**，并非只研究CPU。覆盖 CPU/GPU/DSP/NPU、ISP/编解码/显示、Modem-RF/天线、缓存/DRAM/互连、软件运行时、常驻感知/安全、电源域/封装/散热。严格区分**裸片、同封装/配套芯片、平台、手机整机和网络环境**。
 
 ## 一、最重要的入口
-- **[第31轮：v0.2报告与24页PPT内容合同整合](02-evidence/audits/round-31-v0.2内容整合与证据边界审计-2026-12-04.md)** — 将Round 30新证据真正整合进[详细技术汇报母稿v0.2](05-deliverables/14-智能手机SoC与CPU微架构演进-详细技术汇报母稿-v0.2-2026-12-04.md)和[24页PPT内容合同v0.2](05-deliverables/15-24页技术汇报PPT逐页取材与证据合同-v0.2-2026-12-04.md)；[Round 31状态快照](00-project/project-goal-and-status-round-31-2026-12-04.md) · [事务31](00-project/research-transactions/round-31-2026-12-04.md) · [EX-01—EX-12增量专家评审包](02-evidence/audits/round-31-EX-01-EX-12-v0.2增量专家评审包-2026-12-04.md)。S01—S24结构QA通过，S13/S14/S18/S20/S21/S22/S23定向更新。**v0.2仍为候选稿；[Draft PR #2](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/pull/2)待审，main未合并，PPTX未制作。**
+- **[第31轮：v0.2报告与24页PPT内容合同整合](02-evidence/audits/round-31-v0.2内容整合与证据边界审计-2026-12-04.md)** — 将Round 30新证据真正整合进[详细技术汇报母稿v0.2](05-deliverables/14-智能手机SoC与CPU微架构演进-详细技术汇报母稿-v0.2-2026-12-04.md)和[24页PPT内容合同v0.2](05-deliverables/15-24页技术汇报PPT逐页取材与证据合同-v0.2-2026-12-04.md)；[Round 31状态快照](00-project/project-goal-and-status-round-31-2026-12-04.md) · [事务31](00-project/research-transactions/round-31-2026-12-04.md) · [EX-01—EX-12增量专家评审包](02-evidence/audits/round-31-EX-01-EX-12-v0.2增量专家评审包-2026-12-04.md)。S01—S24结构QA通过，S13/S14/S18/S20/S21/S22/S23定向更新。**v0.2仍为候选稿，Round32已修正标题/链接/台账状态并合并重复前瞻方向；[Draft PR #2](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/pull/2)待审，main未合并，PPTX未制作。**
 
 - **[第30轮：研究终审与2026年Q4证据刷新](02-evidence/audits/round-30-2026Q4-研究终审与新证据增量审计-2026-12-04.md)** — 五个原始研究问题的研究侧裁定、Arm/MediaTek/Qualcomm新产品节点、移动端LLM阶段感知执行与Android系统级资源管理；[Round 30来源卡](02-evidence/sources/round-30-2026Q4-移动SoC异构AI与旗舰产品化来源卡-2026-12-04.md) · [状态快照](00-project/project-goal-and-status-round-30-2026-12-04.md) · [事务30](00-project/research-transactions/round-30-2026-12-04.md) · [母稿增量修订补丁](05-deliverables/12-2026Q4-母稿增量修订补丁-v0.1-2026-12-04.md) · [24页PPT合同修订补丁](05-deliverables/13-24页PPT内容合同-Round30定向修订补丁-v0.1-2026-12-04.md)。**当前在待审分支，尚未合并main；不代表专家签字或正式PPTX完成。**
 
@@ -52,7 +52,7 @@
 - [第十二轮反向审查与技术评审准备](02-evidence/audits/round-12-v1.3-反向审查与技术评审准备-2026-10-22.md)；[正式评审 Issue #1](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/issues/1)。
 - [第十一轮决策性证据收敛与发布闸门](02-evidence/audits/round-11-关键证据收敛与发布闸门-2026-10-21.md)；[第十轮深入审计](02-evidence/audits/round-10-深入内容与正确性审计-2026-10-21.md)。
 - **[续研入口](00-project/00-续研入口.md)** — 唯一主问题、状态、限制和下一步；[五个最终研究问题](00-project/01-任务简报.md)。
-- [全 SoC 主报告中央证据台账 CSV（114条唯一记录）](02-evidence/02-证据台账.csv) — 86条映射核心 Claim、28条未映射；CPU 历史/LLVM 深化分支的独立来源卡按轮次归档，暂不计入此数，待映射回主报告 Claim 时再去重合并。
+- [全 SoC 主报告中央证据台账 CSV（114条唯一记录）](02-evidence/02-证据台账.csv) — 当前88条映射核心 Claim、26条对应判断空白（7条重复/被覆盖、19条背景索引）；CPU 历史/LLVM 深化分支的独立来源卡按轮次归档，暂不计入此数，待映射回主报告 Claim 时再去重合并。
 - [早期/普及型/华为路线 A01–A07 来源卡](02-evidence/sources/round-10-audit-早期与普及型结构原始来源.md)；[第1–9轮研究索引](01-research/README.md)；[跨负载判断与待证伪问题](03-analysis/跨负载判断与待证伪问题.md)。
 - [v1.2审计补充版（历史）](05-deliverables/07-智能手机SoC整体架构演进-技术洞察审计补充修订版-v1.2.md)；[v1.1审计修订版（历史）](05-deliverables/06-智能手机SoC整体架构演进-技术洞察审计修订版-v1.1.md)；[v1.0原始综合稿（历史）](05-deliverables/05-智能手机SoC整体架构演进-技术洞察终稿-v1.md)。
 
@@ -73,6 +73,8 @@
 | [04-figures](04-figures/README.md) | 可编辑图源与示意图 |
 | [05-deliverables](05-deliverables/README.md) | v1.0/v1.1/v1.2历史稿、v1.3当前稿与未来PPTX |
 | [06-tools](06-tools/README.md) | 校验脚本和后续工具 |
+
+- **[Round 32：v0.2冻结前终审](02-evidence/audits/round-32-v0.2冻结前终审-2026-12-04.md)** — 修正24页标题一致性、母稿链接、S23台账口径、S14过强措辞和2027—2028重复方向；核验2026 Arm/MediaTek/OPPO产品化来源。Round32状态快照与事务记录见[状态32](00-project/project-goal-and-status-round-32-2026-12-04.md)和[事务32](00-project/research-transactions/round-32-2026-12-04.md)。
 
 ## 四、下一步
 
