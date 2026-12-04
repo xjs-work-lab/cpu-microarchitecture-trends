@@ -355,11 +355,11 @@ AnandTech在其iPhone A12/A13测试中观察，A13 Thunder在一些FP/SIMD路径
 
 | 厂商/路线 | CPU演进主线 | 全SoC协同特征 | 可讲的共性与差异 | 最大证据缺口 |
 |---|---|---|---|---|
-| **Arm（IP）** | A72/A76/A77/A78前端/窗口/预取连续化；big.LITTLE→DynamIQ；后有premium-efficiency big与C2/CSS | DSU/缓存/互连/QoS/SME2；Mali G2-Ultra NX神经图形 | 清楚的IP方向和设计者动力，但不是OEM设备采用率；2026生态披露了CPU矩阵扩展与GPU神经图形 | 各厂商微结构改动/工艺/OS后真实手机收益；神经图形独立FPS/W数据 |
+| **Arm（IP）** | A72/A76/A77/A78前端/窗口/预取连续化；big.LITTLE→DynamIQ；后有premium-efficiency big与C2/CSS | DSU/缓存/互连/QoS/SME2；Mali G2-Ultra NX神经图形 | 清楚的IP方向和设计者动力，但不是OEM设备采用率；2026生态披露了CPU矩阵扩展与GPU神经图形 [ARM30-01] | 各厂商微结构改动/工艺/OS后真实手机收益；神经图形独立FPS/W数据 |
 | **Apple** | Cyclone→Twister→P/E→OoO E核→Firestorm；A13涉及OS/DRAM状态，2026 A20Pro更多SoC/热变化 | Neural Engine、ISP、系统cache和深度平台软件控制 | P/E持续且E核功能并不“极简”；自研核高并行 | 内部微结构多依赖逆向，未披露设计因果和域功耗 |
 | **Samsung** | M1→M5 4→6 Dec/Ren/Ret、预测、UOC、pre-fetch、跨域访存；后自研核项目结束 | Exynos还包含GPU/NPU、ISP、集成5G等 | 工业论文提供最明确“为什么”的核内案例；终止研发内因未知 | 模型与silicon差、M6未量产、其它Exynos整体实机因果 |
-| **Qualcomm** | Krait自研→原始Kryo→半定制Kryo等→Oryon；2026 Gen 6/Extreme Gen 6为新产品节点 | Adreno、Hexagon/HVX/NPU、Spectra ISP、System Fabric、Modem-RF产品配套 | 自研核并行于Arm标准IP，DSP/Modem/ISP深度整合长期存在；Gen 6官方性能数字仍属厂商对比口径 | Oryon等未公开ROB/LSQ和同频同热结构效益；Gen 6缺跨厂商同条件独立比较 |
-| **MediaTek** | Cortex等Arm IP→2023 D9300 all-big→2025 9500多层core→2026 9600Pro的2+3+3频点组合 | APU、ISP/NPU、存储压缩、动态cache与多媒体；OPPO Find X10 Pro Max与vivo X500系列产品化节点 | 核群工作点细分和高吞吐路径是另一种商业解法 | all-big相对P/E轻负载/持续能效缺控制对照；Dual NPU/Neural Graphics独立收益未隔离 |
+| **Qualcomm** | Krait自研→原始Kryo→半定制Kryo等→Oryon；2026 Gen 6/Extreme Gen 6为新产品节点 | Adreno、Hexagon/HVX/NPU、Spectra ISP、System Fabric、Modem-RF产品配套 | 自研核并行于Arm标准IP，DSP/Modem/ISP深度整合长期存在；Gen 6官方性能数字仍属厂商对比口径 [QCOM30-01] | Oryon等未公开ROB/LSQ和同频同热结构效益；Gen 6缺跨厂商同条件独立比较 |
+| **MediaTek** | Cortex等Arm IP→2023 D9300 all-big→2025 9500多层core→2026 9600Pro的2+3+3频点组合 | APU、ISP/NPU、存储压缩、动态cache与多媒体；OPPO Find X10 Pro Max与vivo X500系列产品化节点 | 核群工作点细分和高吞吐路径是另一种商业解法 [MT30-01][MT30-02][OPPO30-01] | all-big相对P/E轻负载/持续能效缺控制对照；Dual NPU/Neural Graphics独立收益未隔离 |
 | **HiSilicon/Kirin** | 标准Arm IP与部分声称自研/Taishan路线；公开核内参数有限 | Kirin970 NPU/HiAI/双ISP等有同期产品证据 | 移动AI专用化并非Apple孤例；不同生态的软件可达性重要 | Taishan/近代手机核的原始结构披露不足，不能编造ROB/IPC |
 
 **Round 30产品化增量**：Arm于2026-09-08发布CSS for Mobile 2，并于2026-11-30更新生态采用情况，包含C2/SME2与Mali G2-Ultra NX；MediaTek于2026-09-15发布Dimensity 9600 Pro，OPPO Find X10 Pro Max于2026-10-21全球发布，vivo X500系列于11月披露产品化；Qualcomm于2026-09-22公布Snapdragon 8 Elite Gen 6/Extreme Gen 6，相关OEM终端资料随后可核实。厂商百分比均须标明官方比较口径，不作跨厂商独立排名。[ARM30-01][MT30-02][OPPO30-01][MT30-01][QCOM30-01]
@@ -453,10 +453,10 @@ AnandTech在其iPhone A12/A13测试中观察，A13 Thunder在一些FP/SIMD路径
 ### 14.2 核群产品与2026最新日期（重点讲“发生了什么”）
 
 - [Apple A10 Fusion / iPhone7发布，2016-09](https://www.apple.com/newsroom/2016/09/apple-introduces-iphone-7-iphone-7-plus/)；[Apple A11/iPhone8，2017-09](https://www.apple.com/newsroom/2017/09/iphone-8-and-iphone-8-plus-a-new-generation-of-iphone/)；[2024 A18 Pro来源T24-06](../02-evidence/sources/round-24-多层核心组合路线原始来源卡-2026-10-26.md)。
-- [Arm CSS for Mobile 2，2026-09](https://newsroom.arm.com/news/arm-css-for-mobile-2-agentic-ai-mobile-graphics)；[MediaTek Dimensity 9600 Pro，2026-09](https://www.mediatek.com/press-room/mediatek-dimensity-9600-pro-sets-new-standard-for-flagship-smartphone-chips)；[OPPO Find X10 Pro Max正式发布，2026-10-21](https://www.oppo.com/en/newsroom/press/oppo-find-x10-series-global-launch/)。
+- [Arm CSS for Mobile 2，2026-09](https://newsroom.arm.com/news/arm-css-for-mobile-2-agentic-ai-mobile-graphics) [ARM30-01]；[MediaTek Dimensity 9600 Pro，2026-09-15](https://www.mediatek.com/press-room/mediatek-dimensity-9600-pro-sets-new-standard-for-flagship-smartphone-chips) [MT30-02]；[OPPO Find X10 Pro Max预告，2026-09-15](https://www.oppo.com/en/newsroom/press/oppo-mediatek-findx10promax/)与[正式全球发布，2026-10-21](https://www.oppo.com/en/newsroom/press/oppo-find-x10-series-global-launch/) [OPPO30-01]。
 - [Apple A20 Pro/iPhone18 Pro公告，2026-09-09](https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/)；[供货日期，2026-09-11公告](https://www.apple.com/newsroom/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/)。
-- [Qualcomm Snapdragon 8 Elite Gen 6/Extreme Gen 6，2026-09-22](https://www.qualcomm.com/news/releases/2026/09/snapdragon-leads-the-agentic-ai-age-with-two-of-the-worlds-fast)；[Xiaomi 18 Pro Max规格](https://www.mi.com/uk/product/xiaomi-18-pro-max/specs/)；[HONOR Magic9全球发布，2026-11-24](https://www.honor.com/global/news/honor-magic9-launch-global/)。
-- [MediaTek Dimensity 9600 Pro与vivo X500，2026-11-10](https://www.mediatek.com/tek-talk-blogs/the-vivo-x500-series-powered-by-mediatek-dimensity-9600-pro)；[Arm CSS for Mobile 2生态更新，2026-11-30](https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming)。
+- [Qualcomm Snapdragon 8 Elite Gen 6/Extreme Gen 6，2026-09-22](https://www.qualcomm.com/news/releases/2026/09/snapdragon-leads-the-agentic-ai-age-with-two-of-the-worlds-fast) [QCOM30-01]；[Xiaomi 18 Pro Max规格](https://www.mi.com/uk/product/xiaomi-18-pro-max/specs/)；[HONOR Magic9全球发布，2026-11-24](https://www.honor.com/global/news/honor-magic9-launch-global/)。
+- [MediaTek Dimensity 9600 Pro与vivo X500，2026-11-10](https://www.mediatek.com/tek-talk-blogs/the-vivo-x500-series-powered-by-mediatek-dimensity-9600-pro) [MT30-01]；[Arm CSS for Mobile 2生态更新，2026-11-30](https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming) [ARM30-01]。
 - 全SoC早期、产品、软件、ISP和RF等114条中央来源以[v1.3 §11—12](08-智能手机SoC整体架构演进-技术洞察证据收敛版-v1.3.md)、[中央台账CSV](../02-evidence/02-证据台账.csv)为主索引；不要重复发明新ID覆盖历史来源。
 
 ### 14.3 最易被错用的指标：最终汇报版禁止清单
