@@ -23,7 +23,7 @@
 - [Round 30事务记录](research-transactions/round-30-2026-12-04.md)
 
 ## 下一步
-1. 完成YODA、NPU Ready、When NPUs Are Not Always Faster、TurboInfer等论文的全文和测量方法核验。
+1. 补齐YODA与TurboInfer全文和测量方法核验；对COSM不同段落的性能/CPU损失口径逐图表绑定。
 2. 定向修订母稿和24页合同中的S13、S14、S18、S20、S21、S22、S23。
 3. 对28条未映射来源中当前报告实际引用的高优先级记录补Claim映射。
 4. 将研究侧预审结果交由外部技术专家裁决，Issue #1保持OPEN。
