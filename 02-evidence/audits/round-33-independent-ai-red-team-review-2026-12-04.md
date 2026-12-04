@@ -159,11 +159,11 @@ EuroSys 2026移动NPU论文实现面向Qualcomm Hexagon的端到端系统，结�
 | 页 | 本轮建议 | 必须执行 |
 |---|---|---|
 | S13 | PASS WITH QUALIFICATION | 时间轴分开IP/SoC/手机/独立测量；五阶段是重叠分析视角，不是首创日期。 |
-| S14 | PASS WITH QUALIFICATION | 保留当前标题；prefill/decode和CPU/GPU/NPU路径按模型、precision、context、batch、framework与资源状态标条件；SME2标CPU ISA。 |
-| S18 | REVISE | 若该页包含MNN-AECS/YODA/TurboInfer，分开证据卡：MNN-AECS full text；YODA abstract-only；TurboInfer abstract + official review。若S18实际只讲神经图形，则仅保留功能披露标签，不放推理能效数字。 |
-| S20 | REVISE | 分开CPU SME2编译/库路径、NPU Manager模型准入/调度HAL、具体runtime执行路径、PowerBench/Wattson测量路径；箭头注明API调用/策略请求/驱动执行/观测，不能暗示有API就必然硬件执行。 |
-| S21 | REVISE | 如展示TurboInfer，将42.6%/48.3%标为static/dynamic场景的最大power saving；PMU instruction count是控制信号，不是功率仪器。 |
-| S22 | REVISE | 前瞻页增加量化/模型缩小、kernel、带宽、固定功能、cloud/hybrid竞争路线；所有方向标条件与置信度。 |
+| S14 | REVISE | 保留当前标题；prefill/decode和CPU/GPU/NPU路径按模型、precision、context、batch、framework与资源状态标条件；SME2标CPU ISA；分开MNN-AECS全文、YODA摘要、TurboInfer摘要/会议评审证据等级，并补MNN-AECS 250ms OS更新周期与V30 Pro slowdown。 |
+| S18 | PASS WITH QUALIFICATION | 本页实际主题为持续游戏与热稳态；Mali G2-Ultra NX仅作为功能/生态披露，不加独立FPS/功耗收益。MNN-AECS/YODA/TurboInfer不放在本页。 |
+| S20 | REVISE | 分开CPU SME2编译/库路径、NPU Manager模型准入/调度HAL、具体runtime执行路径、PowerBench/Wattson测量路径；箭头注明API调用/策略请求/驱动执行/观测，不能暗示有API就必然硬件执行。补充SystemApi权限与OEM/HAL边界。 |
+| S21 | PASS WITH QUALIFICATION | 本页实际主题为六厂商路线矩阵；保留产品/架构路线分层与UNKNOWN字段，不将厂商对比数字做成跨厂商独立排名。TurboInfer的power-saving数字不应放入本页。 |
+| S22 | REVISE | 前瞻页增加量化/模型缩小、kernel、带宽、固定功能、cloud/hybrid竞争路线；所有方向标条件与置信度。TurboInfer只可标最大power saving，不能转成energy/token/续航；PIM保持探索性。 |
 | S23 | REVISE | 继续保留“后端级能耗 ≠ CPU内部微架构块级功耗”；新增PUBLIC_ONLY / no target-phone validation；不把QPT/Wattson/作者测量/仿真混成一个数据集。 |
 
 **页面内容合同与实际PPT图形尚未渲染。** 本表是内容准入，不是视觉QA。
@@ -188,7 +188,13 @@ EuroSys 2026移动NPU论文实现面向Qualcomm Hexagon的端到端系统，结�
 
 ## 6. 最终准入建议
 
-**允许下一步制作“Review Draft”可编辑PPTX的条件：**
+Round33修订已写回以下两个候选文件（尚未合并main）：
+- [v0.2详细母稿](../../05-deliverables/14-智能手机SoC与CPU微架构演进-详细技术汇报母稿-v0.2-2026-12-04.md)
+- [v0.2 24页内容合同](../../05-deliverables/15-24页技术汇报PPT逐页取材与证据合同-v0.2-2026-12-04.md)
+
+本轮只做定向内容修订，没有制作PPTX，也没有完成逐页视觉QA。
+
+**本轮已将Round33关键修订写回v0.2母稿与24页合同；当前状态为内容修订已落地、仍待复核。允许下一步制作“Review Draft”可编辑PPTX的条件：**
 1. 先完成P0-01、P0-05及P1-02/P1-04/P1-06/P1-07/P1-08/P1-10的文本修订；
 2. 每个百分比旁边标明指标、单位、baseline、设备/负载范围和证据层级；
 3. S20严格区分系统API、HAL接口、engine可控变量、驱动实际行为和测量观测；
