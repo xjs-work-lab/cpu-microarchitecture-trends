@@ -70,13 +70,13 @@
 
 | 页码 | 主要新增主张 | 对应来源 | 核验判断与保留边界 |
 |---|---|---|---|
-| S13 | Arm C2/SME2/Mali G2-Ultra NX；MediaTek 9600 Pro/vivo X500；Qualcomm Gen 6/Extreme Gen 6及终端 | ARM30-01、MT30-01、QCOM30-01 | **CONDITIONAL PASS**。官方产品/生态披露可支持节点与功能状态；厂商性能数字不等于独立实测，IP/SoC/手机上市/独立测量必须分栏 |
+| S13 | Arm C2/SME2/Mali G2-Ultra NX；MediaTek 9600 Pro/OPPO Find X10 Pro Max/vivo X500；Qualcomm Gen 6/Extreme Gen 6及终端 | ARM30-01、MT30-01、MT30-02、OPPO30-01、QCOM30-01 | **CONDITIONAL PASS**。官方产品/生态披露可支持节点与功能状态；厂商性能数字不等于独立实测，IP/SoC/手机上市/独立测量必须分栏 |
 | S14 | Prefill/decode阶段差异；HMX 32×32 tile利用率；CPU/NPU排序随设备与框架变化 | LLM30-02、LLM30-03、LLM30-07、LLM30-08、LLM30-01 | **CONDITIONAL PASS**。HMX仅是Qualcomm Hexagon研究；MNN-AECS只证明CPU侧core/thread选择；YODA NPU后端控制机制未知，不得画成已控制NPU物理核心 |
 | S18 | Mali G2-Ultra NX神经超分、神经帧率重建与降噪 | ARM30-01 | **PASS WITH VENDOR-CLAIM LABEL**。功能/生态可见；不宣称普遍FPS、画质或功耗收益 |
 | S20 | CPU SME2编译/库路径；Android NPU Manager/HAL；PowerBench/QPT与Perfetto/Wattson测量 | ARM30-01、AND30-01、AND30-02、LLM30-02、LLM30-08、LLM30-04 | **CONDITIONAL PASS**。NpuManager是SystemApi且需OEM HAL；Wattson是trace估算；PowerBench是Qualcomm样本的后端级能耗测量；TurboInfer权限/设备范围待全文 |
-| S21 | 六厂商路线矩阵补入Qualcomm Gen 6、Arm C2/SME2/Mali、MediaTek/vivo产品化 | ARM30-01、MT30-01、QCOM30-01 | **CONDITIONAL PASS**。仅支持产品/路线差异，不支持跨厂商性能排名；未公开ROB/LSQ/PRF继续UNKNOWN |
+| S21 | 六厂商路线矩阵补入Qualcomm Gen 6、Arm C2/SME2/Mali、MediaTek/OPPO/vivo产品化 | ARM30-01、MT30-01、MT30-02、OPPO30-01、QCOM30-01 | **CONDITIONAL PASS**。仅支持产品/路线差异，不支持跨厂商性能排名；未公开ROB/LSQ/PRF继续UNKNOWN |
 | S22 | 多域AI、阶段感知调度、NPU test-time compute、GPU神经图形、能耗/热控制与PIM观察方向 | ARM30-01、AND30-01/02、LLM30-02—08 | **CONDITIONAL PASS**。这是条件性方向而非确定产品预测；EnerInfer为预印本，COSM以仿真为主，TurboInfer/YODA全文未审 |
-| S23 | Q3后端级能耗证据升级；微架构单因素消融仍BLOCK；114/86/28台账状态 | Round 30 audit、LLM30-02、LLM30-08、AND30-02 | **PASS WITH LIMITATION**。后端级能耗不等于CPU内部结构级功耗；Round30/31新增来源未改写中央114条唯一ID |
+| S23 | Q3后端级能耗证据升级；微架构单因素消融仍BLOCK；114/88/26台账状态 | Round 30 audit、LLM30-02、LLM30-08、AND30-02 | **PASS WITH LIMITATION**。后端级能耗不等于CPU内部结构级功耗；Round30/31新增来源未改写中央114条唯一ID |
 
 **标题与结构QA**：母稿§15与合同S13/S14/S18/S20/S21/S22/S23的结论式标题已对齐；合同S01—S24各出现一次，无缺页/重复页。以上为内容边界反向核验，不是全文逐句专家审稿，也不等于全部外链和114条台账的逐页核验。
 
