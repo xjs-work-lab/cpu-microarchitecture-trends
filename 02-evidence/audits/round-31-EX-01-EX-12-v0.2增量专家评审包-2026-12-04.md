@@ -1,9 +1,9 @@
 # Round 31｜v0.2增量专家评审包（EX-01—EX-12）｜2026-12-04
 
-**状态：READY_FOR_INDEPENDENT_REVIEW / SUBMISSION_PENDING / NO_EXPERT_VERDICT**
+**状态：SUBMITTED_TO_ISSUE_1 / PUBLIC_REVIEW_INVITATION_POSTED / AWAITING_EXTERNAL_REVIEW / NO_EXPERT_VERDICT**
 **适用对象：v0.2详细技术汇报母稿与24页PPT内容合同**
 **前置基线：第十三轮EX-01—EX-12研究侧预裁决矩阵**
-**当前GitHub状态：Draft PR #2；Issue #1仍OPEN。**
+**当前GitHub状态：Draft PR #2；Issue #1仍OPEN；[Round32增量评审邀请已公开发布](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/issues/1#issuecomment-7413650885)。目前尚无外部专家响应或正式裁决。**
 
 ## 1. 评审目的
 
@@ -69,10 +69,10 @@
 
 请不要仅以“看起来合理”作为通过依据。若公开证据不足，NOT EVALUABLE/UNKNOWN是有效裁决，不要求补造结论。
 
-## 6. 当前不请求专家签字的事项
+## 6. 评审边界与未完成事项
 
 - 本包仅是Round31增量评审材料，不代表任何EX项已获得新专家通过。
-- v0.2母稿/合同仍为候选稿；main分支未合并，Issue #1仍OPEN。
+- v0.2母稿/合同仍为候选稿；main分支未合并，Issue #1仍OPEN。公开邀请已发布，但尚未获得外部专家响应或正式裁决。
 - 完整24页可编辑PPTX尚未制作。
 - 中央114条台账目前88条映射Claim、26条对应判断空白（其中7条重复、19条背景索引）；记录数量不等于独立实验数量。
 
