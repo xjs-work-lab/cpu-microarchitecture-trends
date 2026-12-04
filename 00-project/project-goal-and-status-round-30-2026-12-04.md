@@ -5,7 +5,7 @@
 
 ## 当前判断
 - Q1：CONDITIONAL PASS；历史框架仍成立，但属于代表性综合。
-- Q2：CONDITIONAL PASS / UPDATE；增加移动LLM阶段感知执行、CPU/GPU/NPU/Runtime/OS协同及神经图形证据。
+- Q2：CONDITIONAL PASS / UPDATE；增加移动LLM阶段感知执行、NPU test-time compute、CPU/GPU/NPU/Runtime/OS协同及神经图形证据。
 - Q3：PARTIAL UPGRADE；公开研究已出现CPU cluster/GPU/NPU后端级能耗归因，微架构单因素因果仍BLOCK。
 - Q4：CONDITIONAL PASS / UPDATE；2026产品路线补入Qualcomm Snapdragon 8 Elite Gen 6/Extreme Gen 6及正式终端。
 - Q5：REVISE；2027—2028观察方向增加多域AI、NPU系统级仲裁、GPU神经图形、阶段感知后端调度和能耗/热控制。
