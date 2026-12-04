@@ -1,6 +1,6 @@
 # Round 31｜v0.2增量专家评审包（EX-01—EX-12）｜2026-12-04
 
-**状态：DRAFT_FOR_INDEPENDENT_REVIEW / NOT_SUBMITTED / NO_EXPERT_VERDICT**
+**状态：READY_FOR_INDEPENDENT_REVIEW / SUBMISSION_PENDING / NO_EXPERT_VERDICT**
 **适用对象：v0.2详细技术汇报母稿与24页PPT内容合同**
 **前置基线：第十三轮EX-01—EX-12研究侧预裁决矩阵**
 **当前GitHub状态：Draft PR #2；Issue #1仍OPEN。**
@@ -75,5 +75,7 @@
 - v0.2母稿/合同仍为候选稿；main分支未合并，Issue #1仍OPEN。
 - 完整24页可编辑PPTX尚未制作。
 - 中央114条台账目前88条映射Claim、26条对应判断空白（其中7条重复、19条背景索引）；记录数量不等于独立实验数量。
+
+**Verdict统一口径：** PASS / PASS WITH QUALIFICATION / REVISE / BLOCK / NOT EVALUABLE（与Issue #1原始裁决口径兼容）。
 
 **建议评审出口：** 专家先审EX-03/05/06/09/12等本轮实质变化最大的项目；其余EX-01/02/04/10按需要抽查；EX-07/08沿用旧裁决，除非发现新反证。
