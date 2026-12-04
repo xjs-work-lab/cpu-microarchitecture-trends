@@ -21,6 +21,8 @@
 - [研究终审与新证据增量审计](../02-evidence/audits/round-30-2026Q4-研究终审与新证据增量审计-2026-12-04.md)
 - [移动SoC异构AI与旗舰产品化来源卡](../02-evidence/sources/round-30-2026Q4-移动SoC异构AI与旗舰产品化来源卡-2026-12-04.md)
 - [Round 30事务记录](research-transactions/round-30-2026-12-04.md)
+- [母稿增量修订补丁](../05-deliverables/12-2026Q4-母稿增量修订补丁-v0.1-2026-12-04.md)
+- [24页PPT内容合同修订补丁](../05-deliverables/13-24页PPT内容合同-Round30定向修订补丁-v0.1-2026-12-04.md)
 
 ## 下一步
 1. 补齐YODA与TurboInfer全文和测量方法核验；对COSM不同段落的性能/CPU损失口径逐图表绑定。
