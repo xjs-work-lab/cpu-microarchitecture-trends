@@ -4,7 +4,7 @@
 解释2007—2026智能手机完整SoC/终端平台演进的阶段、模块分工、驱动机制、收益与代价、瓶颈转移和厂商差异；对2027—2028给出有证据边界的条件性参考。采用PUBLIC_ONLY资料，不以新技术立项清单替代历史洞察研究。
 
 ## 当前状态
-- main分支仍以Round 29（2026-10-26）为基线；Round 30/31工作位于待审PR分支，尚未合并。
+- main分支仍以Round 29（2026-10-26）为基线；Round 30/31工作位于[Draft PR #2](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/pull/2)待审分支，PR可合并性检查为mergeable，但尚未合并。
 - Round 30研究终审已形成；Q1/Q2/Q4有条件通过，Q3后端级能耗证据升级但CPU微架构单因素归因仍BLOCK，Q5需更新多域AI/阶段感知调度/OS资源仲裁/神经图形。
 - Round 31已将Round 30增量整合为v0.2候选母稿和24页PPT内容合同；原v0.1文件保持不变。
 - v0.2母稿：`05-deliverables/14-智能手机SoC与CPU微架构演进-详细技术汇报母稿-v0.2-2026-12-04.md`。
