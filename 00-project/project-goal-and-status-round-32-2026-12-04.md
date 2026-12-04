@@ -11,7 +11,7 @@
 - 中央证据台账114条唯一ID；88条映射Claim、26条对应判断空白（7条重复/被覆盖、19条未被当前报告引用的背景索引）。
 - 新增来源卡MT30-02与OPPO30-01，补齐Dimensity 9600 Pro、OPPO Find X10 Pro Max及vivo X500产品化证据。
 - YODA 2026与TurboInfer 2026全文仍未逐页核验；Genie NPU控制变量、TurboInfer设备/PMU/功率测量边界仍未知。
-- Issue #1仍OPEN，无独立技术专家裁决。
+- Issue #1仍OPEN；Round32已发布[公开增量专家评审邀请评论](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/issues/1#issuecomment-7413650885)，附v0.2母稿、24页合同、EX-01—EX-12评审包和终审报告。当前尚无外部专家响应或正式裁决；未向未经核实的GitHub账号发送定向@mention/Review Request。
 - 完整24页可编辑PPTX尚未制作。
 
 ## Round 32入口
@@ -23,9 +23,9 @@
 - [Draft PR #2](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/pull/2)
 
 ## 下一步
-1. 用户审阅v0.2母稿与24页合同，确认研究叙事和页面范围。
-2. 用户确认后，将增量专家评审包提交Issue #1并邀请独立技术专家。
-3. 根据专家裁决修订并冻结内容。
+1. 用户审阅v0.2母稿与24页合同；此项与专家招募并行。
+2. 观察Issue #1公开邀请，核验响应者的相关专业背景与利益冲突，再分配EX项。
+3. 根据真实专家裁决修订并冻结内容；无响应时再评估具名定向邀请。
 4. 冻结后制作可编辑PPTX，保留原生图标、箭头、图表和可编辑文字，逐页渲染验收。
 
-**状态：** ROUND32_CONTENT_REVIEW_PASS_WITH_QUALIFICATIONS / V02_READY_FOR_USER_AND_EXPERT_REVIEW / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / Q3_MICROARCH_CAUSALITY_BLOCKED / EXPERT_REVIEW_PENDING / PPTX_NOT_STARTED。
+**状态：** ROUND32_CONTENT_REVIEW_PASS_WITH_QUALIFICATIONS / V02_READY_FOR_USER_AND_EXPERT_REVIEW / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / Q3_MICROARCH_CAUSALITY_BLOCKED / EXPERT_INVITATION_POSTED_AWAITING_RESPONSES / PPTX_NOT_STARTED。
