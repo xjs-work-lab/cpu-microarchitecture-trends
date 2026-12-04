@@ -2,6 +2,7 @@
 
 ## 当前审计入口
 
+- **[第31轮EX-01—EX-12 v0.2增量专家评审包](audits/round-31-EX-01-EX-12-v0.2增量专家评审包-2026-12-04.md)**：为Issue #1准备的增量专家裁决清单，聚焦S13/S14/S18/S20/S21/S22/S23和YODA/MNN-AECS/TurboInfer/Android NPU Manager的证据边界；尚未提交Issue。
 - **[第31轮v0.2整合与证据边界审计](audits/round-31-v0.2内容整合与证据边界审计-2026-12-04.md)**：v0.2母稿/24页合同整合、S13/S14/S18/S20/S21/S22/S23 source→claim→slide核验，以及114条台账Round31有限映射（88条Claim映射、26条空白，其中7条重复、19条背景索引）。[v0.2母稿](../05-deliverables/14-智能手机SoC与CPU微架构演进-详细技术汇报母稿-v0.2-2026-12-04.md) · [v0.2 24页合同](../05-deliverables/15-24页技术汇报PPT逐页取材与证据合同-v0.2-2026-12-04.md)。
 
 
