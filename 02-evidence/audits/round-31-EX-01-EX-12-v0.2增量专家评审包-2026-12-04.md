@@ -26,7 +26,7 @@
 | NPU Ready / PowerBench | 论文全文关键方法和测量章节已检查 | Qualcomm平台的SoC、CPU cluster、GPU、NPU后端级能耗记录 | 不把后端级能耗等同CPU内部前端/ROB/LSQ等微架构块级功耗 |
 | EuroSys 2026 Mobile NPU test-time compute | 论文全文已检查 | Hexagon HMX 32×32 tile利用率、LLVM Hexagon SDK、三代Snapdragon设备、算子级与端到端结果区分 | 不将Hexagon HMX机制外推到所有厂商NPU |
 | Android NPU Manager / Wattson | AOSP官方文档已核 | Android 17 NPU Manager、SystemApi、AIDL HAL、Perfetto/Wattson估算边界 | 不预设所有Android 17设备均实现NPU HAL；Wattson不是物理rail直接测量 |
-| Arm / MediaTek / Qualcomm 2026产品资料 | 官方发布/产品页面已核 | CSS for Mobile 2、Dimensity 9600 Pro/vivo X500、Snapdragon 8 Elite Gen 6/Extreme Gen 6终端节点 | 不将厂商比较数字当独立实测，不做跨厂商单指标排名 |
+| Arm / MediaTek / OPPO / Qualcomm 2026产品资料 | 官方发布/产品页面已核 | CSS for Mobile 2、Dimensity 9600 Pro/vivo X500、Snapdragon 8 Elite Gen 6/Extreme Gen 6终端节点 | 不将厂商比较数字当独立实测，不做跨厂商单指标排名 |
 
 ## 3. 请专家重点裁决的增量问题
 
