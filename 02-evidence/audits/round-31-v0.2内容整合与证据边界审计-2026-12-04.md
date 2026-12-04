@@ -112,7 +112,7 @@
 1. 继续争取YODA与TurboInfer全文/可复现artifact；拿不到时保持摘要级边界，不无限等待。
 2. 对v0.2母稿与24页合同做一次source→claim→slide反向核验，优先检查S13/S14/S18/S20/S21/S22/S23。
 3. 已对28条历史未映射记录完成一次URL级核对：2条补入Claim映射，7条标记重复，19条保留背景索引；后续只在报告实际引用且改变Claim判断时继续补映射。
-4. 准备Issue #1独立专家评审材料；不代替专家签字。
+4. [Round31 EX-01—EX-12增量专家评审包](round-31-EX-01-EX-12-v0.2增量专家评审包-2026-12-04.md)已准备；下一步由用户确认后再将其提交到Issue #1并邀请独立专家，不代替专家签字。
 5. 用户确认内容冻结后，才进入可编辑PPTX制作与逐页视觉验收。
 
 **状态：** ROUND31_V02_CONTENT_INTEGRATED / STRUCTURE_QA_PASS / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / LEDGER_MAPPING_INCOMPLETE / EXPERT_REVIEW_PENDING / PPTX_NOT_STARTED。
