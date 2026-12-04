@@ -239,8 +239,8 @@ AnandTech在其iPhone A12/A13测试中观察，A13 Thunder在一些FP/SIMD路径
 
 - **CPU矩阵路径**：Arm C2/SME2把矩阵类能力扩展到CPU侧；LiteRT、XNNPACK、KleidiAI等软件栈提供相应可达路径。指令/库存在不等于应用自动调用，仍需确认模型算子覆盖、编译目标、运行时和真实trace。[ARM30-01]
 - **移动LLM阶段差异**：prefill常呈较高矩阵并行度，decode在batch=1时更容易受权重/KV搬运和内存带宽限制；不同设备/框架可能使CPU、GPU、NPU的优劣顺序变化。Hexagon HMX tile研究显示单token decode下矩阵tile利用率可能不足，test-time compute可通过并行路径利用部分空闲矩阵资源，但这是Qualcomm特定平台的研究，不可推广为所有NPU结构。[LLM30-02][LLM30-03][LLM30-07]
-- **Engine与OS能效控制**：MNN-AECS 2025全文展示CPU decode的engine-level core selection；2026 YODA摘要扩展到MNN/Qualcomm Genie两个后端，但其NPU侧控制机制尚未由本轮全文核验。TurboInfer则瞄准GPU kernel间stall期间的细粒度频率控制。它们是不同控制层，不应合并成一个“AI加速器动态调度”黑箱。[LLM30-01][LLM30-04][LLM30-08]
-- **证据边界**：YODA 23%/15%和TurboInfer 42.6%/48.3%目前分别是出版社摘要/会议公开评审报告值；TurboInfer的42.6%/48.3%是power saving，不改写成energy-per-token收益。MNN-AECS全文明确其engine可配置CPU core number/Android affinity，但不能配置GPU/NPU core number/frequency/affinity；不得将这项CPU机制直接移植为YODA-Genie的NPU实现事实。[LLM30-01][LLM30-04][LLM30-08]
+- **Engine与OS能效控制**：MNN-AECS 2025全文展示CPU decode的engine-level core/thread selection及Android affinity；2026 YODA摘要报告MNN/Qualcomm Genie两个backend，但Genie NPU侧控制变量仍未知。TurboInfer摘要/会议公开评审描述GPU kernel间stall期间的PMU instruction-count监控、毫秒级GPU频率控制与TMPC。三者分别属于CPU engine配置、未公开细节的NPU backend集成、GPU频率控制，不能合并成一个“AI加速器动态调度”黑箱。[LLM30-01][LLM30-04][LLM30-08]
+- **证据边界**：YODA 23%/15%来自IEEE摘要级作者报告，完整方法尚未逐页核验；不得推断Genie具体NPU控制变量。TurboInfer 42.6%/48.3%来自ACM摘要，对应static/dynamic resource scenarios的最大power saving；不能改写成energy/token、J/task或续航收益，且设备型号、PMU权限、功率测量边界与baseline仍未知。MNN-AECS Android BatteryManager以50ms间隔轮询，但论文说明OS底层数据更新周期约250ms，短于500ms测试不精确；iOS Xcode Energy Gauge只有relative power、无绝对单位。MNN-AECS摘要的23%为跨设备/数据集平均能耗下降，正文仍报告V30 Pro约6% decode slowdown；不得写成每台设备均无减速。[LLM30-01][LLM30-04][LLM30-08]
 
 ### 6.3 ISP、视频编解码与显示：实时帧期限塑造功能组合
 
@@ -346,10 +346,10 @@ AnandTech在其iPhone A12/A13测试中观察，A13 Thunder在一些FP/SIMD路径
 ### 8.4 CPU矩阵扩展、NPU后端和OS仲裁：软件可达性决定多域能力是否生效
 
 - **CPU侧**：C2/SME2属于CPU指令扩展，不是独立NPU；需要编译器目标特性、库/内核实现和Runtime实际调用。Arm披露LiteRT、XNNPACK与KleidiAI等软件路径，但不能由指令存在推断所有App已启用。[ARM30-01]
-- **NPU侧**：Android 17 NPU Manager描述模型准入、优先级和厂商AIDL HAL协调；NpuManager是SystemApi，设备是否实现取决于OEM/HAL，不能写成所有Android 17手机均已部署。[AND30-01]
-- **Engine侧**：MNN-AECS全文证明CPU thread/core selection可在engine层实现；它同时说明该论文的GPU/NPU core number与frequency控制不可通过其engine接口完成。2026 YODA摘要称集成Qualcomm Genie NPU backend，但未公开全文前不推断其具体控制点。[LLM30-01][LLM30-08]
+- **NPU侧**：Android 17 AOSP的NPU Manager是permission-gated、flagged的系统级模型准入/优先级协调机制：Java NpuManager为SystemApi，npu运行于system_server，并通过android.hardware.npu AIDL scheduling HAL与vendor driver协作。它不是通用第三方Java inference SDK，也不证明所有Android 17手机均已启用或允许App直接控制NPU物理核心/频率/affinity；需逐设备核验OEM/HAL实现。[AND30-01]
+- **Engine侧**：MNN-AECS全文证明的是特定engine中的CPU thread/core selection与Android CPU affinity；其Table 3未显示GPU/NPU core number、frequency或affinity可由该engine配置。YODA摘要称集成Qualcomm Genie NPU backend，但未公开全文/实现前，其NPU侧控制变量仍UNKNOWN，不能从MNN-AECS外推。[LLM30-01][LLM30-08]
 - **GPU侧**：TurboInfer摘要/会议评审披露PMU instruction-count监控与stall-aware GPU频率控制；其权限/驱动接口和设备范围待全文核验。[LLM30-04]
-- **测量侧**：PowerBench/QPT报告Qualcomm SoC、CPU cluster、GPU、NPU后端级能耗；Wattson根据Perfetto trace估算CPU/GPU功耗。后者不是直接物理rail测量，且支持设备有限。[LLM30-02][AND30-02]
+- **测量侧**：PowerBench/QPT论文报告读取Qualcomm Power Telemetry累积能量计数器，对所测设备的SoC、CPU cluster、GPU、NPU逻辑区域进行能量记录；它不分解CPU内部ROB/LSQ/branch predictor等微架构块，也不是本项目自行测量。Wattson则根据Perfetto trace与设备模型生成CPU/DSU/SCU/GPU等硬件块/虚拟rail估算；官方文档提供与实验室测量对照的校验信息，但设备、组件和build支持范围有限，估算值不等于外接仪器直接测得的物理rail读数。[LLM30-02][AND30-02]
 
 ## 9. 厂商路线：相同矛盾，不同取舍
 
@@ -443,10 +443,10 @@ AnandTech在其iPhone A12/A13测试中观察，A13 Thunder在一些FP/SIMD路径
 
 | 来源 | 本稿可用结论 | 必须保留的边界 |
 |---|---|---|
-| [MNN-AECS（arXiv:2506.19884，2025）](https://arxiv.org/pdf/2506.19884v1.pdf) | CPU engine层可按decode阶段选择thread/core配置；提供7台设备、5种模型、4类数据集的完整方法与测量说明 | CPU-only；论文明确engine侧不能配置GPU/NPU core/frequency/affinity；不等于YODA的NPU机制 |
-| [YODA（IEEE TMC Early Access，2026）](https://ieeexplore.ieee.org/abstract/document/11775982) | 摘要报告MNN/Qualcomm Genie后端的engine-level能效结果 | 本轮未取得全文；23%/15%等只标publisher abstract claim；NPU侧实际控制变量UNKNOWN |
-| [TurboInfer（MobiSys 2026）](https://dl.acm.org/doi/10.1145/3745756.3809208) | 摘要/公开评审报告GPU stall监控与毫秒级频率控制；两类手机power saving最高42.6%/48.3% | 全文未逐页核验；设备型号、PMU权限、功率计量边界和baseline UNKNOWN；power saving不可自动改写为energy saving |
-| [NPU Ready（PACM MAS 2026）](https://arxiv.org/abs/2607.05475) | PowerBench提供部分SoC/CPU cluster/GPU/NPU后端级能耗归因 | 样本集中于Qualcomm设备；不是CPU内部微架构块级消融 |
+| [MNN-AECS（arXiv:2506.19884，2025）](https://arxiv.org/pdf/2506.19884v1.pdf) | CPU engine层可按decode阶段选择thread/core配置；7台设备、5种模型、4类数据集；摘要报告平均能耗下降23% | CPU-only；Table 3不支持GPU/NPU core/frequency/affinity控制。Android BatteryManager 50ms轮询但OS更新约250ms，短于500ms测试不精确；iOS Energy Gauge为无绝对单位的relative power。正文报告V30 Pro约6% slowdown，平均结果不能表述为每台设备均无减速；不等于YODA的NPU机制 |
+| [YODA（IEEE TMC Early Access，2026）](https://ieeexplore.ieee.org/abstract/document/11775982) | 摘要报告MNN/Qualcomm Genie后端的engine-level能效结果 | 本轮未取得可逐页核验的全文；23%/15%等只标publisher abstract claim；Genie侧控制变量UNKNOWN，不推断物理NPU core/frequency/affinity |
+| [TurboInfer（MobiSys 2026）](https://dl.acm.org/doi/10.1145/3745756.3809208) | 摘要/公开评审报告GPU stall监控、PMU instruction count与毫秒级频率控制；static/dynamic场景最大power saving为42.6%/48.3% | 全文未逐页核验；设备型号、PMU权限、driver/kernel改动、功率计量边界、baseline与误差UNKNOWN；power saving不可改写为energy/token或续航 |
+| [NPU Ready（PACM MAS 2026）](https://arxiv.org/abs/2607.05475) | PowerBench通过Qualcomm Power Telemetry累积能量计数器报告SoC/CPU cluster/GPU/NPU逻辑区域能量 | 当前全文v2描述4台Qualcomm手机；部分端到端结果标为estimated；不是CPU内部微架构块级消融，也不是本项目自行测量 |
 | [When NPUs Are Not Always Faster（AICAS 2026）](https://arxiv.org/abs/2605.27435) | 说明特定Snapdragon/llama.cpp配置下NPU算子优势可能被fallback/调度抵消 | 单设备/单SoC，不得外推为NPU普遍慢 |
 | [Scaling LLM Test-Time Compute with Mobile NPU（EuroSys 2026）](https://doi.org/10.1145/3767295.3769382) | Hexagon HMX tile利用率、test-time compute与低层编译/Runtime协同 | 限Qualcomm Hexagon V73/V75/V79；算子级加速不等于端到端token加速 |
 
