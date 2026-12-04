@@ -84,7 +84,7 @@ v0.2的**研究主线和24页叙事结构可以保留**。本轮没有发现需�
 1. YODA 2026全文及Genie后端控制变量仍未取得。
 2. TurboInfer全文/公开artifact、设备型号、PMU权限、功率计量边界与baseline仍未知。
 3. CPU内部微架构单因素功耗/性能因果仍缺同条件独立消融；Q3继续BLOCK。
-4. Issue #1尚未获得真实技术专家的EX-01—EX-12裁决。
+4. Issue #1已发布公开专家评审邀请，但尚未获得真实技术专家的EX-01—EX-12裁决。
 5. 可编辑PPTX尚未制作，也未做逐页渲染/视觉验收。
 
 ## 8. 冻结建议与下一步
@@ -92,9 +92,9 @@ v0.2的**研究主线和24页叙事结构可以保留**。本轮没有发现需�
 **研究侧建议：v0.2可以进入用户审阅和独立专家增量评审；暂不标记为最终冻结版。**
 
 建议顺序：
-1. 用户审阅v0.2母稿与24页合同，确认研究叙事和页面范围。
-2. 用户确认后，将Round31 EX-01—EX-12增量专家评审包提交到Issue #1，邀请独立专家裁决。
-3. 根据专家意见修订并冻结内容。
+1. 用户审阅v0.2母稿与24页合同，确认研究叙事和页面范围；此项可与外部评审并行。
+2. 在[Issue #1公开邀请评论](https://github.com/xjs-work-lab/cpu-microarchitecture-trends/issues/1#issuecomment-7413650885)收集独立专家响应，按专长分配EX项；当前尚无外部专家响应或正式裁决。
+3. 根据专家意见修订并冻结内容；若长期无人响应，再评估是否需要定向联系具名候选专家。
 4. 再制作可编辑PPTX，按既定蓝白学术风格保留原生图标、箭头、图表和可编辑文字；逐页渲染验收。
 
-**状态：** ROUND32_CONTENT_REVIEW_PASS_WITH_QUALIFICATIONS / V02_READY_FOR_USER_AND_EXPERT_REVIEW / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / Q3_MICROARCH_CAUSALITY_BLOCKED / EXPERT_REVIEW_PENDING / PPTX_NOT_STARTED。
+**状态：** ROUND32_CONTENT_REVIEW_PASS_WITH_QUALIFICATIONS / V02_READY_FOR_USER_AND_EXPERT_REVIEW / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / Q3_MICROARCH_CAUSALITY_BLOCKED / EXPERT_INVITATION_POSTED_AWAITING_RESPONSES / PPTX_NOT_STARTED。
