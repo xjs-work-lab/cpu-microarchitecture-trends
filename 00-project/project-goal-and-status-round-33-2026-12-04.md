@@ -8,7 +8,7 @@
 - v0.2详细母稿与24页PPT合同已完成Round32研究侧内容终审；原结论PASS WITH QUALIFICATIONS仍只代表研究侧预审，不是正式专家裁决。
 - Round33已完成两条独立AI研究Agent的claim-level红队复核，并由主审直接对照v0.2母稿、24页合同和Round31 EX定义。AI Agent不是人类专家，未取得具名人类专家签字。
 - Round33新增关键修订要求：Android 17 NPU Manager的SystemApi/permission/AIDL边界；MNN-AECS 50ms轮询与250ms OS更新周期、V30 Pro slowdown；YODA Genie控制变量未知；TurboInfer power-only边界；PowerBench/QPT硬件telemetry与CPU block归因边界；Wattson trace/model estimate边界。
-- 研究主结论未推翻；EX-03/04/09/12需REVISE，EX-01/02/05/06/08/10/11为PASS WITH QUALIFICATION，EX-07本轮未重开。详细见Round33审计。
+- 研究主结论未推翻；EX-03/04/09/12需REVISE，EX-01/02/05/06/08/10/11为PASS WITH QUALIFICATION，EX-07本轮未重开。详细见Round33审计。\n- 已将Round33定向修订写回v0.2母稿与24页内容合同：补充NPU Manager权限/API/HAL边界、MNN-AECS 250ms底层更新与V30 Pro约6% slowdown、YODA Genie控制未知、PowerBench/QPT与Wattson测量层级、TurboInfer power-only及前瞻竞争路线。S18游戏页与S21厂商矩阵页的准入映射已按实际内容纠正。
 - P0阻断：不能把MNN-AECS CPU控制外推为YODA物理NPU控制；不能把TurboInfer 42.6%/48.3% power saving改写为energy/token或续航。
 - 中央证据台账114条唯一ID；88条映射Claim、26条对应判断空白（7条重复/被覆盖、19条历史背景索引）。
 - YODA与TurboInfer全文仍未逐页核验；Genie NPU控制变量、TurboInfer设备/PMU/功率边界仍未知。
@@ -32,4 +32,4 @@
 4. 逐页检查Notes、页码、箭头语义、留白、字号、图标和渲染；不得用整页PNG替代可编辑PPT。
 5. 外部专家后续若响应，再将意见作为额外审查记录合并；不将AI审查冒充人类签字。
 
-**状态：** ROUND33_AI_RED_TEAM_COMPLETE / V02_REVISIONS_REQUIRED / REVIEW_DRAFT_PPTX_NEXT / FINAL_SIGNOFF_NOT_GRANTED。
+**状态：** ROUND33_AI_RED_TEAM_COMPLETE / V02_TARGETED_REVISIONS_APPLIED_PENDING_QA / REVIEW_DRAFT_PPTX_NEXT / FINAL_SIGNOFF_NOT_GRANTED。
