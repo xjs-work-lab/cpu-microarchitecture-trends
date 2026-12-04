@@ -21,6 +21,7 @@
 
 ## Round 31入口
 - [Round 31整合审计](../02-evidence/audits/round-31-v0.2内容整合与证据边界审计-2026-12-04.md)
+- [Round 31 EX-01—EX-12增量专家评审包](../02-evidence/audits/round-31-EX-01-EX-12-v0.2增量专家评审包-2026-12-04.md)
 - [Round 31事务记录](research-transactions/round-31-2026-12-04.md)
 - [v0.2详细技术汇报母稿](../05-deliverables/14-智能手机SoC与CPU微架构演进-详细技术汇报母稿-v0.2-2026-12-04.md)
 - [v0.2 24页PPT内容合同](../05-deliverables/15-24页技术汇报PPT逐页取材与证据合同-v0.2-2026-12-04.md)
@@ -30,7 +31,7 @@
 1. 补齐YODA与TurboInfer全文/公开artifact；无法取得时维持摘要级边界。
 2. 对v0.2母稿和24页合同做source→claim→slide反向审计，重点S13/S14/S18/S20/S21/S22/S23。
 3. 对28条未关联来源中当前报告实际引用项补Claim映射，不机械清零。
-4. 准备Issue #1外部专家评审；研究侧预审不等于专家签字。
+4. 增量专家评审包已准备；待用户确认后提交Issue #1并邀请独立专家。研究侧预审不等于专家签字。
 5. 内容冻结并经用户确认后，再制作可编辑PPTX。
 
 **状态：** ROUND31_V02_CONTENT_INTEGRATED / STRUCTURE_QA_PASS / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / LEDGER_MAPPING_INCOMPLETE / EXPERT_REVIEW_PENDING / PPTX_NOT_STARTED。
