@@ -1,6 +1,6 @@
 # 智能手机 SoC 整体架构演进｜技术洞察知识库
 
-> **当前状态（2026-12-04）：Round 29仍是main分支最新基线；Round 30研究刷新、Round 31 v0.2整合与Round 32冻结前终审修订已形成待审PR分支。** v0.2详细母稿与24页内容合同已整合并通过结构检查，但仍是候选稿；YODA/TurboInfer全文待核验，114条台账已有88条Claim映射、26条对应判断空白（7条重复、19条背景索引），Issue #1已发布Round32公开专家评审邀请，尚待外部响应和正式裁决，完整可编辑PPTX尚未制作。
+> **当前状态（2026-12-04）：Round 29仍是main分支最新基线；Round 30研究刷新、Round 31 v0.2整合与Round 32冻结前终审修订已形成待审PR分支。** v0.2详细母稿与24页内容合同已整合并通过结构检查，但仍是候选稿；YODA/TurboInfer全文待核验，114条台账已有88条Claim映射、26条对应判断空白（7条重复、19条背景索引），Issue #1已发布Round32公开专家评审邀请，尚待外部响应和正式裁决，Round33已完成两条独立AI红队复核，发现若干P0/P1修订项；允许修订后制作Review Draft可编辑PPTX，但不能标记最终冻结。完整PPTX尚未制作。
 
 仓名 `cpu-microarchitecture-trends` 沿用早期命名；项目研究对象是**智能手机完整 SoC/平台的 2007—2026 年演进及 2027—2028 年有条件前瞻**，并非只研究CPU。覆盖 CPU/GPU/DSP/NPU、ISP/编解码/显示、Modem-RF/天线、缓存/DRAM/互连、软件运行时、常驻感知/安全、电源域/封装/散热。严格区分**裸片、同封装/配套芯片、平台、手机整机和网络环境**。
 
@@ -84,3 +84,10 @@
 4. **维持台账卫生：** Round31已将S04/E04映射到现有Claim，并标记7条同URL重复；剩余19条背景索引不机械映射，只有进入报告的新来源才补Claim。
 5. **保持正式技术审核独立：** 公开邀请已发出，仍待真实外部专家裁决；Q3微架构单因素收益仍BLOCK。
 6. **研究内容冻结后再制作可编辑PPTX：** 文字、图标、箭头和图表使用原生可编辑元素，并逐页渲染验收。
+
+
+## Round 33｜独立AI红队复核（2026-12-04）
+- [Round33独立AI红队复核报告](02-evidence/audits/round-33-independent-ai-red-team-review-2026-12-04.md)：两条独立研究Agent分别审查SoC/CPU/异构AI与Android/Runtime/功耗测量；主审再直接对照v0.2母稿、24页合同和EX定义。
+- [Round33事务记录](00-project/research-transactions/round-33-2026-12-04.md) · [Round33状态快照](00-project/project-goal-and-status-round-33-2026-12-04.md)。
+- 结论：研究主线保留，但v0.2需按P0/P1修订；特别是YODA NPU控制未知、TurboInfer power saving不可换算energy/token、NPU Manager权限/系统接口边界、MNN-AECS测量周期与速度限定、PowerBench/QPT及Wattson测量层级。
+- 两条AI Agent不是人类专家签字；实际PPTX尚未制作，版式/渲染QA尚未开始。下一步先修订母稿与24页合同，再制作Review Draft可编辑PPTX。
