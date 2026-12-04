@@ -30,8 +30,8 @@
 ## 下一步
 1. 补齐YODA与TurboInfer全文/公开artifact；无法取得时维持摘要级边界。
 2. 对v0.2母稿和24页合同做source→claim→slide反向审计，重点S13/S14/S18/S20/S21/S22/S23。
-3. 对28条未关联来源中当前报告实际引用项补Claim映射，不机械清零。
+3. 台账已完成Round31有限分流：88条映射Claim、26条对应判断空白（7条重复/被覆盖、19条当前报告未引用背景索引）；后续仅在新来源进入报告并改变Claim判断时再更新。
 4. 增量专家评审包已准备；待用户确认后提交Issue #1并邀请独立专家。研究侧预审不等于专家签字。
 5. 内容冻结并经用户确认后，再制作可编辑PPTX。
 
-**状态：** ROUND31_V02_CONTENT_INTEGRATED / STRUCTURE_QA_PASS / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / LEDGER_MAPPING_INCOMPLETE / EXPERT_REVIEW_PENDING / PPTX_NOT_STARTED。
+**状态：** ROUND31_V02_CONTENT_INTEGRATED / STRUCTURE_QA_PASS / YODA_FULLTEXT_PENDING / TURBOINFER_FULLTEXT_PENDING / LEDGER_TRIAGED_88_26 / EXPERT_REVIEW_PENDING / PPTX_NOT_STARTED。
